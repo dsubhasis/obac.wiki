@@ -9,11 +9,11 @@ So far the study was limited to individual users. Similar users (users having sa
 References :8ball: 
 
 Journals :
-1. Subhasis Dasgupta , Pinakpani Pal, Chandan Mazumdar, Aditya Bagchi , Resolving Authorisation Conflicts by Ontology Views for Controlled Access to a Digital Library, Journal of Knowledge Management (Accepted for Volume 18, Number 1, 2015 ).
-2. Ranjan Kumar Maji, Arijita Sarkar, Sunirmal Khatua, Subhasis Dasgupta, Zhumur Ghosh: PVT: an efficient computational procedure to speed up next-generation sequence analysis. BMC Bioinformatics 15: 167 (2014)
-3. Subhasis Dasgupta, Aditya Bagchi: Controlling Access to a Digital Library Ontology - A Graph Transformation Approach. International Journal of Next-Generation Computing (IJNGC) 5(1) (2014), pp 22 - 42
-Conferences :
-4. Subhasis Dasgupta, Aditya Bagchi: A Graph-Based Formalism for Controlling Access to a Digital Library Ontology. Computer Information Systems and Industrial Management - 11th IFIP TC 8 International Conference, CISIM 2012, Venice, Italy, September 26-28, Lecture Notes in Computer Science, Volume 7564 PP 111-122, Springer
-5. Subhasis Dasgupta; Aditya Bagchi, Resolving conflicts between role-hierarchy and concept-hierarchy in a Digital Library ontology, Emerging Applications of Information Technology (EAIT), 2012 Third International Conference on , vol., no., pp.443,446, Nov. 30 2012-Dec. 1 2012 
-doi: 10.1109/EAIT.2012.6408004
-6. Subhasis Dasgupta, Aditya Bagchi: Controlled Access over Documents for Concepts Having Multiple Parents in a Digital Library Ontology. Computer Information Systems - Analysis and Technologies - 10th International Conference, CISIM 2011, Kolkata, India, December 14-16, 2011. Proceedings: Communications in Computer and Information Science (CCIS) Volume 245, PP 277-285, Springer http:// dx.doi.org/10.1007/978-3-642-27245-5_33
+1.  Subhasis Dasgupta , Pinakpani Pal, Chandan Mazumdar, Aditya Bagchi , Resolving Authorisation Conflicts by Ontology Views for Controlled Access to a Digital Library, Journal of Knowledge Management (Accepted for Volume 18, Number 1, 2015 ).
+*
+*  Subhasis Dasgupta, Aditya Bagchi: Controlling Access to a Digital Library Ontology - A Graph Transformation Approach. International Journal of Next-Generation Computing (IJNGC) 5(1) (2014), pp 22 - 42
+* . Conferences :
+*  Subhasis Dasgupta, Aditya Bagchi: A Graph-Based Formalism for Controlling Access to a Digital Library Ontology. Computer Information Systems and Industrial Management - 11th IFIP TC 8 International Conference, CISIM 2012, Venice, Italy, September 26-28, Lecture Notes in Computer Science, Volume 7564 PP 111-122, Springer
+*  Subhasis Dasgupta; Aditya Bagchi, Resolving conflicts between role-hierarchy and concept-hierarchy in a Digital Library ontology, Emerging Applications of Information Technology (EAIT), 2012 Third International Conference on , vol., no., pp.443,446, Nov. 30 2012-Dec. 1 2012 
+ doi: 10.1109/EAIT.2012.6408004
+*  Subhasis Dasgupta, Aditya Bagchi: Controlled Access over Documents for Concepts Having Multiple Parents in a Digital Library Ontology. Computer Information Systems - Analysis and Technologies - 10th International Conference, CISIM 2011, Kolkata, India, December 14-16, 2011. Proceedings: Communications in Computer and Information Science (CCIS) Volume 245, PP 277-285, Springer http:// dx.doi.org/10.1007/978-3-642-27245-5_33
